@@ -1,0 +1,105 @@
+{
+  "logo/logo.webp": {
+    "bytes": 31002,
+    "width": 512,
+    "height": 512
+  },
+  "logo/logo-icon.png": {
+    "bytes": 23785,
+    "width": 128,
+    "height": 128
+  },
+  "fish/pineapple-swordtail.webp": {
+    "bytes": 158044,
+    "width": 1080,
+    "height": 1080
+  },
+  "fish/balloon-platy.webp": {
+    "bytes": 80606,
+    "width": 1200,
+    "height": 798
+  },
+  "fish/pecoak-blue.webp": {
+    "bytes": 82788,
+    "width": 1080,
+    "height": 1080
+  },
+  "fish/sankekoi-swordtail.webp": {
+    "bytes": 19320,
+    "width": 800,
+    "height": 712
+  },
+  "fish/calico-platy.webp": {
+    "bytes": 36930,
+    "width": 1200,
+    "height": 1200
+  },
+  "fish/see-through-koi.webp": {
+    "bytes": 24486,
+    "width": 792,
+    "height": 564
+  },
+  "fish/red-lace-guppy.webp": {
+    "bytes": 69144,
+    "width": 1080,
+    "height": 748
+  },
+  "fish/midnight-platy.webp": {
+    "bytes": 253746,
+    "width": 599,
+    "height": 1200
+  },
+  "fish/golden-yellow-tuxedo.webp": {
+    "bytes": 63460,
+    "width": 949,
+    "height": 1200
+  },
+  "instagram/afr.webp": {
+    "bytes": 66542,
+    "width": 800,
+    "height": 800
+  },
+  "instagram/beeta.webp": {
+    "bytes": 114498,
+    "width": 800,
+    "height": 800
+  },
+  "instagram/metal-red.webp": {
+    "bytes": 61420,
+    "width": 800,
+    "height": 800
+  },
+  "instagram/pecoak-blue.webp": {
+    "bytes": 47724,
+    "width": 800,
+    "height": 800
+  },
+  "instagram/srilankan-snow-white.webp": {
+    "bytes": 56322,
+    "width": 800,
+    "height": 800
+  },
+  "instagram/vilot-king-kobra.webp": {
+    "bytes": 75324,
+    "width": 800,
+    "height": 800
+  },
+  "hero/poster.webp": {
+    "bytes": 48122,
+    "width": 1280,
+    "height": 720
+  },
+  "hero/fish-swimming.mp4": {
+    "bytes": 800416
+  },
+  "og-image.jpg": {
+    "bytes": 82531,
+    "width": 1200,
+    "height": 630
+  },
+  "hero/poster-mobile.webp": {
+    "bytes": 14580,
+    "width": 640,
+    "height": 360
+  }
+}
